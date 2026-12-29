@@ -35,4 +35,4 @@ This policy may be updated if the extension's storage behavior or features chang
 
 ## Contact
 
-For support or privacy questions regarding Gmail Fast Links, please open an issue on the project's repository or contact the maintainer through the listing support channel.
+For support or privacy questions regarding Gmail Fast Links, please open an **[Issue](https://github.com/JNavas2/Gmail-Fast-Links/issues)**.
