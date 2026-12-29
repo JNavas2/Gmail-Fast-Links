@@ -1,0 +1,237 @@
+/*
+ * Gmail Fast Links - Sidebar & Dialog Stylesheet
+ * Compact classic styling for sidebar Fast Links and add/edit modal dialog
+ * © John Navas 2027, All Rights Reserved
+ */
+
+#gfl-container {
+    margin: 8px 14px 10px 16px;
+    font-family: "Google Sans", Roboto, Arial, sans-serif;
+    font-size: 13.5px;
+    line-height: 1.28;
+    color: #202124;
+    user-select: none;
+}
+
+.gfl-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.gfl-title-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 700;
+    font-size: 14px;
+    color: #202124;
+}
+
+.gfl-info {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1;
+    color: #6d9eeb;
+}
+
+.gfl-add {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    font-family: inherit;
+    font-size: 13.5px;
+    color: #202124;
+    text-decoration: underline;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.gfl-add:hover {
+    color: #1a73e8;
+}
+
+.gfl-list {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 0 12px;
+}
+
+.gfl-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    margin: 0;
+    padding: 1px 0;
+}
+
+.gfl-link {
+    flex: 1;
+    min-width: 0;
+    color: #4b2c71;
+    text-decoration: underline;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    cursor: pointer;
+}
+
+.gfl-link:hover {
+    color: #1a73e8;
+}
+
+.gfl-row.is-disabled .gfl-link {
+    color: #9aa0a6;
+    text-decoration: none;
+    pointer-events: none;
+    cursor: default;
+}
+
+.gfl-actions {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    flex: 0 0 auto;
+}
+
+.gfl-icon-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    width: 15px;
+    height: 15px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    line-height: 1;
+    opacity: 0.9;
+}
+
+.gfl-icon-btn:hover {
+    opacity: 1;
+    transform: scale(1.08);
+}
+
+.gfl-toggle-icon {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    box-sizing: border-box;
+    border: 2px solid #f1c232;
+    background: transparent;
+}
+
+.gfl-row.is-disabled .gfl-toggle-icon {
+    border-color: #bdc1c6;
+    background: transparent;
+}
+
+.gfl-edit {
+    color: #f39c12;
+    font-size: 13px;
+}
+
+.gfl-delete {
+    color: #e05252;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+/* Modal Dialog for Add / Edit */
+.gfl-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(32, 33, 36, 0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 99999;
+    font-family: "Google Sans", Roboto, Arial, sans-serif;
+}
+
+.gfl-dialog {
+    background: #ffffff;
+    color: #202124;
+    width: 360px;
+    max-width: calc(100vw - 32px);
+    border-radius: 8px;
+    padding: 16px 18px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+}
+
+.gfl-dialog-title {
+    margin: 0 0 12px 0;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.gfl-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 10px;
+}
+
+.gfl-label {
+    font-size: 12px;
+    color: #5f6368;
+}
+
+.gfl-input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 6px 8px;
+    border: 1px solid #dadce0;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 13px;
+    color: #202124;
+    background: #ffffff;
+}
+
+.gfl-input:focus {
+    outline: none;
+    border-color: #1a73e8;
+}
+
+.gfl-dialog-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.gfl-btn {
+    padding: 5px 12px;
+    border-radius: 4px;
+    border: 1px solid #dadce0;
+    background: #ffffff;
+    color: #202124;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.gfl-btn:hover {
+    background: #f8f9fa;
+}
+
+.gfl-btn-primary {
+    background: #1a73e8;
+    border-color: #1a73e8;
+    color: #ffffff;
+}
+
+.gfl-btn-primary:hover {
+    background: #1765cc;
+}
