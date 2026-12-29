@@ -18,7 +18,7 @@ Gmail Fast Links adds a compact, classic "Fast Links" section to the left sideba
 ## Source & License
 
 - Repository: [JNavas2/Gmail-Fast-Links](https://github.com/JNavas2/Gmail-Fast-Links)
-- License: MIT License (`LICENSE`)
+- License: MIT License ([LICENSE](https://github.com/JNavas2/Gmail-Fast-Links/blob/main/LICENSE))
 - Support & bug reports: [GitHub Issues](https://github.com/JNavas2/Gmail-Fast-Links/issues)
 
 ## Disclaimer
