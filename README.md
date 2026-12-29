@@ -1,2 +1,26 @@
 # Gmail Fast Links
-Search Links in Gmail browser left sidebar (replacing Gmail Quick Links)
+
+Gmail Fast Links adds a compact, classic "Fast Links" section to the left sidebar of Web Gmail so you can jump straight to saved search queries without cluttering your bookmarks bar. (Replaces the discontinued Gmail Quick Links.)
+
+## Features
+
+- **One-click query capture:** Click **Add Fast Link** to capture your active Gmail search query and save it with an editable name dialog.
+- **Compact classic layout:** Tight vertical spacing, underlined links, and three inline row actions—toggle (enable/disable), edit, and delete.
+- **Cross-device syncing:** Uses `chrome.storage.sync` to sync across devices.
+
+## Privacy
+
+- No ads, external servers, analytics, tracking, or remote code.
+- Saved link definitions stay scoped to your extension storage and browser sync profile.
+- Free and open-source software (FOSS) under the MIT License.
+- Full privacy details: [PRIVACY.md](PRIVACY.md)
+
+## Source & License
+
+- Repository: [JNavas2/Gmail-Fast-Links](https://github.com/JNavas2/Gmail-Fast-Links)
+- License: MIT License (`LICENSE`)
+- Support & bug reports: [GitHub Issues](https://github.com/JNavas2/Gmail-Fast-Links/issues)
+
+## Disclaimer
+
+Gmail Fast Links is an independent, unofficial extension and is not affiliated with, endorsed by, or sponsored by Google LLC.
