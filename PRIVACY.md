@@ -29,6 +29,12 @@ Your saved Fast Links are stored using the browser's `chrome.storage.sync` API (
 - **Edit or delete individual links:** Use the Edit or Delete controls directly inside the **Fast Links** sidebar section in Gmail.
 - **Remove all extension data:** Uninstall **Gmail Fast Links** from your browser extensions page (`edge://extensions` or `chrome://extensions`), or clear extension storage in your browser profile settings.
 
+## Open Source and Licensing
+
+- **Gmail Fast Links** is free and open-source software (FOSS).
+- Source code is available on GitHub at [JNavas2/Gmail-Fast-Links](https://github.com/JNavas2/Gmail-Fast-Links).
+- Licensed under the **MIT License** (see the `LICENSE` file in the repository).
+
 ## Changes to This Policy
 
 This policy may be updated if the extension's storage behavior or features change. Any updates will be reflected by the "Last updated" date above.
