@@ -5,14 +5,14 @@ Gmail Fast Links adds a compact, classic "Fast Links" section to the left sideba
 ## Features
 
 - **One-click query capture:** Click **Add Fast Link** to capture your active Gmail search query and save it with an editable name dialog.
-- **Compact classic layout:** Tight vertical spacing, underlined links, and three inline row actions—toggle (enable/disable), edit, and delete.
+- **Compact classic layout:** Tight vertical spacing and three inline row actions—toggle (enable/disable), edit, and delete.
 - **Cross-device syncing:** Uses `chrome.storage.sync` to sync across devices.
 
 ## Privacy
 
 - No ads, external servers, analytics, tracking, or remote code.
+- Free, open-source software (FOSS) under the MIT License.
 - Saved link definitions stay scoped to your extension storage and browser sync profile.
-- Free and open-source software (FOSS) under the MIT License.
 - Full privacy details: [PRIVACY.md](PRIVACY.md)
 
 ## Source & License
