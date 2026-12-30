@@ -8,6 +8,11 @@ Gmail Fast Links adds a compact, classic "Fast Links" section to the left sideba
 - **Compact classic layout:** Tight vertical spacing and three inline row actions—toggle (enable/disable), edit, and delete.
 - **Cross-device syncing:** Uses `chrome.storage.sync` to sync across devices.
 
+## Browsers
+
+- Chrome: [Gmail Fast Links](https://chromewebstore.google.com/detail/gmail-fast-links/pdhahmhgihpneoaoldhkehaeanedingo?hl=en)
+- Edge: _Coming Soon_
+
 ## Privacy
 
 - No ads, external servers, analytics, tracking, or remote code.
