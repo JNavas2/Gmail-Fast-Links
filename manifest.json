@@ -1,7 +1,7 @@
 {
     "manifest_version": 3,
     "name": "Gmail Fast Links",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "description": "Search Links in Gmail browser left sidebar (replacing Gmail Quick Links)",
     "icons": {
         "16": "images/icon-16.png",
@@ -15,6 +15,10 @@
     "host_permissions": [
         "https://mail.google.com/*"
     ],
+    "options_ui": {
+        "page": "options.html",
+        "open_in_tab": false
+    },
     "content_scripts": [
         {
             "matches": [

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<!--
+  Gmail Fast Links - Options Panel
+  © John Navas 2027, All Rights Reserved
+-->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gmail Fast Links — Options</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 18px 20px;
+            font-family: "Google Sans", Roboto, Arial, sans-serif;
+            font-size: 13.5px;
+            line-height: 1.4;
+            color: #202124;
+            background: #ffffff;
+            min-width: 380px;
+        }
+
+        .opt-panel {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        .opt-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+
+        .opt-icon {
+            flex: 0 0 auto;
+            width: 48px;
+            height: 48px;
+        }
+
+        .opt-title {
+            margin: 0;
+            font-size: 17px;
+            font-weight: 600;
+            color: #202124;
+        }
+
+        .opt-subtitle {
+            margin: 3px 0 0 0;
+            font-size: 12.5px;
+            color: #5f6368;
+        }
+
+        .opt-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+
+        .opt-btn {
+            flex: 0 0 108px;
+            width: 108px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 6px 8px;
+            border-radius: 5px;
+            border: 1.5px solid #3c4043;
+            font-family: inherit;
+            font-size: 13px;
+            font-weight: 500;
+            color: #202124;
+            white-space: nowrap;
+            cursor: pointer;
+            transition: filter 0.12s ease, transform 0.06s ease;
+        }
+
+        .opt-btn:hover {
+            filter: brightness(0.96);
+        }
+
+        .opt-btn:active {
+            transform: translateY(1px);
+        }
+
+        /* Softly colored Export, Import & Merge buttons */
+        .opt-btn-export {
+            background-color: #e3f0fd;
+            margin-right: auto;
+        }
+
+        .opt-btn-import {
+            background-color: #efe7fb;
+        }
+
+        .opt-btn-merge {
+            background-color: #e0f5f2;
+        }
+
+        .opt-status {
+            margin: 0 0 16px 0;
+            font-size: 12px;
+            line-height: 1.5;
+            color: #5f6368;
+            min-height: 54px;
+        }
+
+        .opt-confirm-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .opt-confirm-text {
+            font-size: 12px;
+            line-height: 1.35;
+            color: #202124;
+            font-weight: 500;
+        }
+
+        .opt-confirm-btns {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            flex: 0 0 auto;
+        }
+
+        .opt-confirm-btn {
+            padding: 4px 10px;
+            border-radius: 4px;
+            border: 1.5px solid #3c4043;
+            background: #ffffff;
+            color: #202124;
+            font-family: inherit;
+            font-size: 12px;
+            font-weight: 500;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+
+        .opt-confirm-btn:hover {
+            filter: brightness(0.96);
+        }
+
+        .opt-confirm-yes {
+            background-color: #efe7fb;
+        }
+
+        .opt-footer {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding-top: 14px;
+            border-top: 1px solid #e8eaed;
+        }
+
+        .opt-footer-btn {
+            flex: 0 0 108px;
+            width: 108px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 5px 8px;
+            border-radius: 5px;
+            border: 1.5px solid #202124;
+            font-family: inherit;
+            font-size: 13px;
+            font-weight: 500;
+            color: #202124;
+            text-decoration: none;
+            white-space: nowrap;
+            cursor: pointer;
+            transition: filter 0.12s ease, transform 0.06s ease;
+        }
+
+        .opt-footer-btn:hover {
+            filter: brightness(0.96);
+        }
+
+        .opt-footer-btn:active {
+            transform: translateY(1px);
+        }
+
+        /* Pastel colors matching Archive Page footer buttons */
+        .opt-btn-review {
+            background-color: #e4fbe6;
+            margin-right: auto;
+        }
+
+        .opt-btn-issue {
+            background-color: #fce4ec;
+        }
+
+        .opt-btn-suggest {
+            background-color: #fff9d6;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="opt-panel">
+        <header class="opt-header">
+            <img src="images/icon-48.png" alt="" class="opt-icon" width="48" height="48">
+            <div>
+                <h1 class="opt-title">Gmail Fast Links</h1>
+                <p class="opt-subtitle">Backup or restore your saved search queries</p>
+            </div>
+        </header>
+
+        <section class="opt-actions" aria-label="Backup and Restore">
+            <button type="button" id="btn-export" class="opt-btn opt-btn-export" title="Download saved links as JSON">
+                Export
+            </button>
+            <button type="button" id="btn-import" class="opt-btn opt-btn-import"
+                title="Replace all existing links from JSON">
+                Import
+            </button>
+            <button type="button" id="btn-merge" class="opt-btn opt-btn-merge"
+                title="Add links from JSON, replacing on matching search queries">
+                Merge
+            </button>
+            <input type="file" id="file-import" accept="application/json,.json" hidden>
+        </section>
+
+        <div id="status-msg" class="opt-status" role="status" aria-live="polite">
+            <strong>Export</strong> saves links in a JSON file.<br>
+            <strong>Import</strong> replaces all existing links from exported JSON file.<br>
+            <strong>Merge</strong> adds links, replacing on matching search queries.
+        </div>
+
+        <footer class="opt-footer">
+            <a id="link-review" href="https://chromewebstore.google.com/" target="_blank" rel="noopener noreferrer"
+                class="opt-footer-btn opt-btn-review">Leave Review</a>
+            <a href="https://github.com/JNavas2/Gmail-Fast-Links/issues" target="_blank" rel="noopener noreferrer"
+                class="opt-footer-btn opt-btn-issue">Report Issue</a>
+            <a href="https://github.com/JNavas2/Gmail-Fast-Links/discussions" target="_blank" rel="noopener noreferrer"
+                class="opt-footer-btn opt-btn-suggest">Suggestion</a>
+        </footer>
+    </main>
+    <script src="options.js"></script>
+</body>
+
+</html>
